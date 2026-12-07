@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&logo=vite&logoColor=white&label=DocFix&color=0EA5E9" alt="DocFix Son Sürüm" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Son Sürüm" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Canlı" /></a>
+<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://belgemetin.vercel.app"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&logo=vercel&logoColor=white&label=DocFix&color=0EA5E9" alt="DocFix Canlı PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Son Sürüm" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Canlı" /></a>
 
 </div>
 
@@ -22,7 +22,7 @@
 
 Yerelde çalışan, **sade, denetlenebilir ve kullanıcıyı yormayan yazılımlar** üretmeye odaklanıyorum — sıfır bağımlılıklı yapay zeka ajan altyapılarından çevrimdışı çalışan mobil/web uygulamalarına ve otonom editoryal veri hatlarına kadar.
 
-- **Güncel Odak:** Çoklu ajan Markdown hafızası sunan [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2` kararlı sürüm), çevrimdışı öncelikli Capacitor/PWA uygulamaları ve otonom haber iş akışları.
+- **Güncel Odak:** Çoklu ajan Markdown hafızası sunan [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2` kararlı sürüm), [DocFix](https://belgemetin.vercel.app) ve [Niyaz](https://niyaz-app.vercel.app) gibi çevrimdışı öncelikli Capacitor/PWA uygulamaları ve otonom haber iş akışları.
 - **Mühendislik Standartları:** Gereksiz bağımlılık yok, sıkı statik tip kontrolü ve otomatik test kapıları, şeffaf düz-dosya (Markdown/JSON) veri saklama ve varsayılan olarak güvenli sınırlar.
 - **İş Birliği:** Hata bildirimleri, mimari fikirler ve katkılar için [Issues](https://github.com/strangerforge/engramkeep/issues) ve [Discussions](https://github.com/strangerforge/engramkeep/discussions) sekmeleri her zaman açıktır.
 
@@ -70,7 +70,7 @@ Yerelde çalışan, **sade, denetlenebilir ve kullanıcıyı yormayan yazılıml
         Gömülü Tesseract.js WASM OCR (TR/EN), piksel tabanlı inpainting, stil uyumlu metin düzenleme, gizlilik sansürleme, otomatik tarama/perspektif düzeltme, imza/kaşe ve çok sayfalı PDF dışa aktarma özelliklerini bir araya getiren <b>tamamen çevrimdışı belge stüdyosu</b> — <b>sunucu yok, bulut yükleme yok, %100 cihaz içi</b>.
       </p>
       <p>
-        <a href="https://github.com/strangerforge/docfix/blob/main/README.tr.md"><img src="https://img.shields.io/badge/GitHub-T%C3%BCrk%C3%A7e%20README-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Sürüm" /></a>
+        <a href="https://belgemetin.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1%20Web-PWA%20A%C3%A7-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Canlı Web PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/blob/main/README.tr.md"><img src="https://img.shields.io/badge/GitHub-T%C3%BCrk%C3%A7e%20README-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Sürüm" /></a>
       </p>
     </td>
   </tr>

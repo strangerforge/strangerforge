@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&logo=vite&logoColor=white&label=DocFix&color=0EA5E9" alt="DocFix Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Latest Release" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Live-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Live" /></a>
+<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://belgemetin.vercel.app"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&logo=vercel&logoColor=white&label=DocFix&color=0EA5E9" alt="DocFix Live PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Latest Release" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Live-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Live" /></a>
 
 </div>
 
@@ -22,7 +22,7 @@
 
 I focus on building **calm, auditable software that runs locally and stays out of your way**—from stdlib-only AI agent infrastructure to offline-capable cross-platform apps and autonomous editorial pipelines.
 
-- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2` stable) for multi-agent Markdown memory, alongside offline-first Capacitor/PWA apps and automated news workflows.
+- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2` stable) for multi-agent Markdown memory, alongside offline-first apps like [DocFix](https://belgemetin.vercel.app) and [Niyaz](https://niyaz-app.vercel.app), plus automated news workflows.
 - **Engineering Standards:** Zero unnecessary dependencies, strict static typing & automated verification gates, transparent flat-file storage, and security-by-default boundaries.
 - **Collaboration:** Feedback, bug reports, and architecture ideas are always welcome via [Issues](https://github.com/strangerforge/engramkeep/issues) and [Discussions](https://github.com/strangerforge/engramkeep/discussions).
 
@@ -70,7 +70,7 @@ I focus on building **calm, auditable software that runs locally and stays out o
         <b>Client-side, offline-capable document studio</b> combining bundled Tesseract.js WASM OCR (EN/TR), canvas inpainting, style-matched text editing, privacy redaction, auto-scan perspective correction, signatures/stamps, and multi-page PDF export — <b>zero backend, zero cloud uploads, 100% on-device</b>.
       </p>
       <p>
-        <a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Release" /></a>
+        <a href="https://belgemetin.vercel.app"><img src="https://img.shields.io/badge/Live%20Web-Open%20PWA-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Web PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Release" /></a>
       </p>
     </td>
   </tr>
