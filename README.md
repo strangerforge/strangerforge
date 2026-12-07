@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Latest Release" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Live-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Live" /></a>&nbsp;<a href="https://github.com/strangerforge?tab=repositories"><img src="https://img.shields.io/badge/Craft-Local--First%20%26%20Zero--Dep-0969DA?style=for-the-badge" alt="Local-First and Zero-Dep" /></a>
+<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&logo=vite&logoColor=white&label=DocFix&color=0EA5E9" alt="DocFix Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Latest Release" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Live-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Live" /></a>
 
 </div>
 
@@ -47,6 +47,30 @@ I focus on building **calm, auditable software that runs locally and stays out o
       </p>
       <p>
         <a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/badge/PyPI-Install%20Package-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Package" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="Engramkeep GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep/blob/main/docs/BENCHMARK.md"><img src="https://img.shields.io/badge/Benchmark-95.6%25%20Top--1-10B981?style=for-the-badge" alt="Benchmark" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="125" align="center" valign="top">
+      <a href="https://github.com/strangerforge/docfix"><img src="https://raw.githubusercontent.com/strangerforge/docfix/main/public/icons/icon-192.svg" width="95" height="95" alt="DocFix Logo" /></a>
+      <br/>
+      <sub><b>● Open Source</b></sub>
+    </td>
+    <td valign="top">
+      <h3>📄 DocFix — 100% Local-Only Document Cleanup, Redaction &amp; Annotation PWA</h3>
+      <p>
+        <a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=flat-square&color=0EA5E9&label=Release" alt="Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/docfix/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/Privacy-100%25%20Local--Only-10B981?style=flat-square" alt="100% Local-Only" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/Engine-WASM%20OCR%20%E2%80%A2%20PDF-0969DA?style=flat-square" alt="WASM OCR and PDF" /></a>
+      </p>
+      <p>
+        <b>Client-side, offline-capable document studio</b> combining bundled Tesseract.js WASM OCR (EN/TR), canvas inpainting, style-matched text editing, privacy redaction, auto-scan perspective correction, signatures/stamps, and multi-page PDF export — <b>zero backend, zero external AI, zero API keys</b>.
+      </p>
+      <p>
+        <a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Release" /></a>
       </p>
     </td>
   </tr>
@@ -106,15 +130,15 @@ I focus on building **calm, auditable software that runs locally and stays out o
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=light" />
+    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" alt="Tech Stack" />
   </picture>
 </div>
 
 <br/>
 
-- **Core & Runtimes:** Python 3.10–3.14 (stdlib-first CLI & servers), TypeScript / JavaScript (ES6+), Node.js, Capacitor (iOS / Android)
+- **Core & Runtimes:** Python 3.10–3.14 (stdlib-first CLI & servers), TypeScript / React 19 / Vite, WebAssembly (WASM), Node.js, Capacitor (iOS / Android)
 - **AI Tooling & Quality:** MCP (Model Context Protocol), PyPI Trusted Publishing (OIDC), `pytest`, `mypy`, `ruff`
 - **Architecture:** Local-First Flat-Data (Markdown / JSON), Progressive Web Apps (PWA), Service Workers, Autonomous Cron Pipelines
 - **Deployment & Cloud:** PyPI, GitHub Actions, GitHub Releases, Vercel Global Edge CDN

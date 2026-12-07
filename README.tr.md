@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Son Sürüm" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Canlı" /></a>&nbsp;<a href="https://github.com/strangerforge?tab=repositories"><img src="https://img.shields.io/badge/Yakla%C5%9F%C4%B1m-Yerel--%C3%96ncelikli-0969DA?style=for-the-badge" alt="Yerel Öncelikli Yaklaşım" /></a>
+<a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/github/v/release/strangerforge/engramkeep?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20engramkeep&color=10B981" alt="Engramkeep PyPI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&logo=vite&logoColor=white&label=DocFix&color=0EA5E9" alt="DocFix Son Sürüm" /></a>&nbsp;<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&logo=capacitor&logoColor=white&label=Niyaz&color=1B6B4A" alt="Niyaz Son Sürüm" /></a>&nbsp;<a href="https://aigunluk.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1-AI%20G%C3%BCnl%C3%BCk-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Günlük Canlı" /></a>
 
 </div>
 
@@ -47,6 +47,30 @@ Yerelde çalışan, **sade, denetlenebilir ve kullanıcıyı yormayan yazılıml
       </p>
       <p>
         <a href="https://pypi.org/project/engramkeep/"><img src="https://img.shields.io/badge/PyPI-Paketi%20Kur-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Paketi" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep/blob/main/README.tr.md"><img src="https://img.shields.io/badge/GitHub-T%C3%BCrk%C3%A7e%20README-181717?style=for-the-badge&logo=github&logoColor=white" alt="Engramkeep GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/engramkeep/blob/main/docs/BENCHMARK.md"><img src="https://img.shields.io/badge/Benchmark-95.6%25%20Top--1-10B981?style=for-the-badge" alt="Benchmark" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="125" align="center" valign="top">
+      <a href="https://github.com/strangerforge/docfix/blob/main/README.tr.md"><img src="https://raw.githubusercontent.com/strangerforge/docfix/main/public/icons/icon-192.svg" width="95" height="95" alt="DocFix Logosu" /></a>
+      <br/>
+      <sub><b>● Açık Kaynak</b></sub>
+    </td>
+    <td valign="top">
+      <h3>📄 DocFix — %100 Yerel Belge Temizleme, Sansürleme &amp; Düzenleme PWA Uygulaması</h3>
+      <p>
+        <a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=flat-square&color=0EA5E9&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/docfix/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/blob/main/README.tr.md"><img src="https://img.shields.io/badge/Gizlilik-%25100%20Yerel-10B981?style=flat-square" alt="%100 Yerel" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/blob/main/README.tr.md"><img src="https://img.shields.io/badge/Motor-WASM%20OCR%20%E2%80%A2%20PDF-0969DA?style=flat-square" alt="WASM OCR ve PDF" /></a>
+      </p>
+      <p>
+        Gömülü Tesseract.js WASM OCR (TR/EN), piksel tabanlı inpainting, stil uyumlu metin düzenleme, gizlilik sansürleme, otomatik tarama/perspektif düzeltme, imza/kaşe ve çok sayfalı PDF dışa aktarma özelliklerini bir araya getiren <b>tamamen çevrimdışı belge stüdyosu</b> — <b>sunucu yok, bulut yapay zeka yok, API anahtarı yok</b>.
+      </p>
+      <p>
+        <a href="https://github.com/strangerforge/docfix/blob/main/README.tr.md"><img src="https://img.shields.io/badge/GitHub-T%C3%BCrk%C3%A7e%20README-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Sürüm" /></a>
       </p>
     </td>
   </tr>
@@ -106,15 +130,15 @@ Yerelde çalışan, **sade, denetlenebilir ve kullanıcıyı yormayan yazılıml
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" alt="Teknoloji Yığını" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=light" />
+    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Cnodejs%2Csqlite%2Chtml%2Ccss%2Ctailwind%2Cgit%2Cgithub%2Cgithubactions%2Cvercel%2Cfigma&theme=dark" alt="Teknoloji Yığını" />
   </picture>
 </div>
 
 <br/>
 
-- **Çekirdek & Çalışma Zamanları:** Python 3.10–3.14 (stdlib öncelikli CLI & sunucular), TypeScript / JavaScript (ES6+), Node.js, Capacitor (iOS / Android)
+- **Çekirdek & Çalışma Zamanları:** Python 3.10–3.14 (stdlib öncelikli CLI & sunucular), TypeScript / React 19 / Vite, WebAssembly (WASM), Node.js, Capacitor (iOS / Android)
 - **AI Araçları & Kalite:** MCP (Model Context Protocol), PyPI Trusted Publishing (OIDC), `pytest`, `mypy`, `ruff`
 - **Mimari:** Yerel Öncelikli Düz Veri (Markdown / JSON), Progressive Web Apps (PWA), Service Workers, Otonom Cron Hatları
 - **Dağıtım & Bulut:** PyPI, GitHub Actions, GitHub Releases, Vercel Global Edge CDN
