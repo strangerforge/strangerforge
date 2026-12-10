@@ -62,15 +62,15 @@ I focus on building **calm, auditable software that runs locally and stays out o
       <sub><b>● Open Source</b></sub>
     </td>
     <td valign="top">
-      <h3>📄 DocFix — 100% Local-Only Document Cleanup, Redaction &amp; Annotation PWA</h3>
+      <h3>📄 DocFix — 100% Local-Only Document Studio, Smart PII Redaction &amp; PDF PWA</h3>
       <p>
-        <a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=flat-square&color=0EA5E9&label=Release" alt="Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/docfix/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/Privacy-100%25%20Local--Only-10B981?style=flat-square" alt="100% Local-Only" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/Engine-WASM%20OCR%20%E2%80%A2%20PDF-0969DA?style=flat-square" alt="WASM OCR and PDF" /></a>
+        <a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=flat-square&color=0EA5E9&label=Release" alt="Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/docfix/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/Privacy-100%25%20Local--Only-10B981?style=flat-square" alt="100% Local-Only" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/Engine-WASM%20OCR%20%E2%80%A2%20PDF%20%E2%80%A2%20QR-0969DA?style=flat-square" alt="WASM OCR, PDF and QR" /></a>
       </p>
       <p>
-        <b>Client-side, offline-capable document studio</b> combining bundled Tesseract.js WASM OCR (EN/TR), canvas inpainting, style-matched text editing, privacy redaction, auto-scan perspective correction, signatures/stamps, and multi-page PDF export — <b>zero backend, zero cloud uploads, 100% on-device</b>.
+        <b>Client-side, offline-capable bilingual (TR/EN) document studio</b> combining Tesseract.js WASM OCR, checksum-verified PII redaction (T.C., IBAN, Luhn cards), security watermarks, non-destructive editable layers, adaptive shadow cleaning &amp; 2× enhancement, offline QR/CSV table extraction, password-protected PDF merge/split, and batch mode — <b>zero backend, zero cloud uploads, 100% on-device</b>.
       </p>
       <p>
-        <a href="https://belgemetin.vercel.app"><img src="https://img.shields.io/badge/Live%20Web-Open%20PWA-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Web PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-0EA5E9?style=for-the-badge" alt="DocFix Release" /></a>
+        <a href="https://belgemetin.vercel.app"><img src="https://img.shields.io/badge/Live%20Web-Open%20PWA-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Web PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="DocFix GitHub" /></a>&nbsp;<a href="https://github.com/strangerforge/docfix/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/docfix?style=for-the-badge&color=0EA5E9&label=Release" alt="DocFix Release" /></a>
       </p>
     </td>
   </tr>
