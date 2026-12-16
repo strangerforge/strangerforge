@@ -81,7 +81,7 @@ Yerelde çalışan, **sade, denetlenebilir ve kullanıcıyı yormayan yazılıml
 <table width="100%">
   <tr>
     <td width="125" align="center" valign="top">
-      <a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://tavaf.vercel.app/icons/icon-192.png" width="95" height="95" alt="Refik Uygulama İkonu" /></a>
+      <a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://tavaf.vercel.app/icons/icon-192.png?v=151" width="95" height="95" alt="Refik Uygulama İkonu" /></a>
       <br/>
       <sub><b>● Açık Kaynak</b></sub>
     </td>

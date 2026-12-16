@@ -81,7 +81,7 @@ I focus on building **calm, auditable software that runs locally and stays out o
 <table width="100%">
   <tr>
     <td width="125" align="center" valign="top">
-      <a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://tavaf.vercel.app/icons/icon-192.png" width="95" height="95" alt="Refik App Icon" /></a>
+      <a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://tavaf.vercel.app/icons/icon-192.png?v=151" width="95" height="95" alt="Refik App Icon" /></a>
       <br/>
       <sub><b>● Open Source</b></sub>
     </td>
