@@ -81,20 +81,20 @@ I focus on building **calm, auditable software that runs locally and stays out o
 <table width="100%">
   <tr>
     <td width="125" align="center" valign="top">
-      <a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://tavaf.vercel.app/images/kaaba-haram.jpg" width="95" height="95" alt="Refik App Cover" /></a>
+      <a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://tavaf.vercel.app/icons/icon-192.png" width="95" height="95" alt="Refik App Icon" /></a>
       <br/>
       <sub><b>● Open Source</b></sub>
     </td>
     <td valign="top">
-      <h3>🕋 Refik — Offline-First Hajj &amp; Umrah Companion (Android APK &amp; Web)</h3>
+      <h3>🕋 Refik — Offline-First Hajj &amp; Umrah Companion (Installable PWA &amp; Android APK)</h3>
       <p>
-        <a href="https://github.com/strangerforge/refik-hac-umre/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/refik-hac-umre?style=flat-square&color=D4A238&label=Release" alt="Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/Architecture-100%25%20Offline--First-0F1D3A?style=flat-square&logo=capacitor&logoColor=white" alt="Offline-First" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="MIT License" /></a>
+        <a href="https://github.com/strangerforge/refik-hac-umre/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/refik-hac-umre?style=flat-square&color=D4A238&label=Release" alt="Latest Release" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://tavaf.vercel.app"><img src="https://img.shields.io/badge/PWA-Installable%20%E2%80%A2%20Offline-0F1D3A?style=flat-square&logo=pwa&logoColor=D4A238" alt="Installable PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="MIT License" /></a>
       </p>
       <p>
-        <b>Free, ad-free, registration-free pilgrimage companion</b> with step-by-step Umrah &amp; Hajj guides (4 madhhabs), GPS + step-counter Tawaf/Sa'y tracker with PDF export, full offline Quran (114 surahs), 194+ duas with embedded Arabic audio &amp; native Android TTS, offline prayer times for 325+ cities, Qibla compass, 47 Siyer landmarks, intraday SAR/USD/EUR converter, 3-language SOS card, and custom SHA-256 verified Android OTA auto-updates.
+        <b>Free, ad-free, registration-free Installable PWA &amp; Android APK pilgrimage companion</b> with step-by-step Umrah &amp; Hajj guides (4 madhhabs), GPS + step-counter Tawaf/Sa'y tracker with PDF export, full offline Quran (114 surahs), 194+ duas with embedded Arabic audio &amp; native Android TTS, offline prayer times for 325+ cities, Qibla compass, 47 Siyer landmarks, intraday SAR/USD/EUR converter, 3-language SOS card, and custom SHA-256 verified Android OTA auto-updates.
       </p>
       <p>
-        <a href="https://tavaf.vercel.app"><img src="https://img.shields.io/badge/Live%20Web-tavaf.vercel.app-0F1D3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Web Preview" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-ota/releases/latest/download/Refik-Hac-Umre-Arkadasi.apk"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="Refik GitHub" /></a>
+        <a href="https://tavaf.vercel.app"><img src="https://img.shields.io/badge/Open%20PWA-tavaf.vercel.app-0F1D3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Live PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-ota/releases/latest/download/Refik-Hac-Umre-Arkadasi.apk"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre"><img src="https://img.shields.io/badge/GitHub-View%20Repo%20%E2%98%85-181717?style=for-the-badge&logo=github&logoColor=white" alt="Refik GitHub" /></a>
       </p>
     </td>
   </tr>

@@ -81,20 +81,20 @@ Yerelde çalışan, **sade, denetlenebilir ve kullanıcıyı yormayan yazılıml
 <table width="100%">
   <tr>
     <td width="125" align="center" valign="top">
-      <a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://tavaf.vercel.app/images/kaaba-haram.jpg" width="95" height="95" alt="Refik Uygulama Kapağı" /></a>
+      <a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://tavaf.vercel.app/icons/icon-192.png" width="95" height="95" alt="Refik Uygulama İkonu" /></a>
       <br/>
       <sub><b>● Açık Kaynak</b></sub>
     </td>
     <td valign="top">
-      <h3>🕋 Refik — Çevrimdışı Hac &amp; Umre Arkadaşı (Android APK &amp; Web)</h3>
+      <h3>🕋 Refik — Çevrimdışı Hac &amp; Umre Arkadaşı (Yüklenebilir PWA &amp; Android APK)</h3>
       <p>
-        <a href="https://github.com/strangerforge/refik-hac-umre/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/refik-hac-umre?style=flat-square&color=D4A238&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://img.shields.io/badge/Mimari-%25100%20%C3%87evrimd%C4%B1%C5%9F%C4%B1-0F1D3A?style=flat-square&logo=capacitor&logoColor=white" alt="Çevrimdışı Öncelikli" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/blob/main/LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-10B981?style=flat-square" alt="MIT Lisansı" /></a>
+        <a href="https://github.com/strangerforge/refik-hac-umre/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/refik-hac-umre?style=flat-square&color=D4A238&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml"><img src="https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;<a href="https://tavaf.vercel.app"><img src="https://img.shields.io/badge/PWA-Y%C3%BCklenebilir%20%E2%80%A2%20%C3%87evrimd%C4%B1%C5%9F%C4%B1-0F1D3A?style=flat-square&logo=pwa&logoColor=D4A238" alt="Yüklenebilir PWA" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/blob/main/LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-10B981?style=flat-square" alt="MIT Lisansı" /></a>
       </p>
       <p>
-        <b>Tamamen ücretsiz, reklamsız ve üyeliksiz</b> Hac &amp; Umre yol arkadaşı. 4 mezhep adım adım ibadet rehberi, GPS + adım sayaçlı Tavaf/Sa'y sayacı ve PDF özeti, çevrimdışı tam Kur'an (114 sure), gömülü sesli &amp; yerli Android TTS destekli 194+ dua, 325+ şehir namaz vakitleri, kıble pusulası, 47 Siyer noktası, dakikalık canlı SAR/USD/EUR çevirici, 3 dilli SOS kartı ve SHA-256 doğrulamalı otomatik OTA güncelleme sistemi.
+        <b>Tamamen ücretsiz, reklamsız ve üyeliksiz yüklenebilir PWA &amp; Android APK</b> Hac &amp; Umre yol arkadaşı. 4 mezhep adım adım ibadet rehberi, GPS + adım sayaçlı Tavaf/Sa'y sayacı ve PDF özeti, çevrimdışı tam Kur'an (114 sure), gömülü sesli &amp; yerli Android TTS destekli 194+ dua, 325+ şehir namaz vakitleri, kıble pusulası, 47 Siyer noktası, dakikalık canlı SAR/USD/EUR çevirici, 3 dilli SOS kartı ve SHA-256 doğrulamalı otomatik OTA güncelleme sistemi.
       </p>
       <p>
-        <a href="https://tavaf.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1%20Web-tavaf.vercel.app-0F1D3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Canlı Web Önizleme" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-ota/releases/latest/download/Refik-Hac-Umre-Arkadasi.apk"><img src="https://img.shields.io/badge/%C4%B0ndir-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK İndir" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://img.shields.io/badge/GitHub-T%C3%BCrk%C3%A7e%20README-181717?style=for-the-badge&logo=github&logoColor=white" alt="Refik GitHub" /></a>
+        <a href="https://tavaf.vercel.app"><img src="https://img.shields.io/badge/PWA%20A%C3%A7-tavaf.vercel.app-0F1D3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Canlı PWA Aç" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-ota/releases/latest/download/Refik-Hac-Umre-Arkadasi.apk"><img src="https://img.shields.io/badge/%C4%B0ndir-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK İndir" /></a>&nbsp;<a href="https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md"><img src="https://img.shields.io/badge/GitHub-T%C3%BCrk%C3%A7e%20README-181717?style=for-the-badge&logo=github&logoColor=white" alt="Refik GitHub" /></a>
       </p>
     </td>
   </tr>
