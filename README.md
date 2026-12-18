@@ -71,7 +71,7 @@ Free, ad-free, registration-free pilgrimage companion with step-by-step Umrah & 
 Free, ad-free products whose source code is maintained privately, with public release channels, changelogs, and issue trackers:
 
 - <img src="./assets/icons/niyaz.png" width="20" height="20" align="absmiddle" alt="Niyaz" /> &nbsp;**[Niyaz](https://github.com/strangerforge/Niyaz)** — 100% offline, ad-free Islamic daily companion (prayer times, 3D Qibla compass, Quran reader, smart tasbih) for Android, iOS & Web. · [Live Web](https://niyaz-app.vercel.app) · [APK & IPA Releases](https://github.com/strangerforge/Niyaz/releases/latest)
-- <img src="./assets/icons/aigunluk.png" width="20" height="20" align="absmiddle" alt="AI Günlük" /> &nbsp;**[AI Günlük](https://github.com/strangerforge/aigunluk)** — Autonomous 24/7 AI news & signal radar running on GitHub Actions cron pipelines, distilling full articles into crisp Turkish editorial briefings. · [Live Platform](https://aigunluk.vercel.app) · [Platform Hub](https://github.com/strangerforge/aigunluk)
+- <img src="./assets/icons/aigunluk.png" width="20" height="20" align="absmiddle" alt="AI Günlük" /> &nbsp;**[AI Günlük](https://github.com/strangerforge/aigunluk)** — Autonomous 24/7 AI news &amp; signal radar with multi-view corporate editorial UI (Trends, Social Radar, 85+ day Archive, TTS briefings) powered by GitHub Actions cron pipelines. · [Live Platform](https://aigunluk.vercel.app) · [Platform Hub](https://github.com/strangerforge/aigunluk) · [Release](https://github.com/strangerforge/aigunluk/releases/latest)
 
 ---
 

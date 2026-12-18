@@ -71,7 +71,7 @@
 Kaynak kodu özel tutulan, ücretsiz, reklamsız uygulamaların resmi sürüm ve geri bildirim merkezleri:
 
 - <img src="./assets/icons/niyaz.png" width="20" height="20" align="absmiddle" alt="Niyaz" /> &nbsp;**[Niyaz](https://github.com/strangerforge/Niyaz/blob/main/README.tr.md)** — Android, iOS ve Web için %100 çevrimdışı, reklamsız günlük ibadet arkadaşı (namaz vakitleri, 3B Kıble, Kur'an, akıllı tesbih). · [Canlı Web](https://niyaz-app.vercel.app) · [APK & IPA Sürümleri](https://github.com/strangerforge/Niyaz/releases/latest)
-- <img src="./assets/icons/aigunluk.png" width="20" height="20" align="absmiddle" alt="AI Günlük" /> &nbsp;**[AI Günlük](https://github.com/strangerforge/aigunluk/blob/main/README.tr.md)** — GitHub Actions cron boru hatlarıyla 7/24 çalışan, tam makale okuyup yoğun Türkçe özetler üreten otonom yapay zeka haber radarı. · [Canlı Platform](https://aigunluk.vercel.app) · [Platform Merkezi](https://github.com/strangerforge/aigunluk/blob/main/README.tr.md)
+- <img src="./assets/icons/aigunluk.png" width="20" height="20" align="absmiddle" alt="AI Günlük" /> &nbsp;**[AI Günlük](https://github.com/strangerforge/aigunluk/blob/main/README.tr.md)** — GitHub Actions cron boru hatlarıyla 7/24 çalışan; Trendler, Sosyal Radar, 85+ günlük Arşiv ve sesli okuma destekli kurumsal Türkçe yapay zeka haber platformu. · [Canlı Platform](https://aigunluk.vercel.app) · [Platform Merkezi](https://github.com/strangerforge/aigunluk/blob/main/README.tr.md) · [Sürüm](https://github.com/strangerforge/aigunluk/releases/latest)
 
 ---
 
