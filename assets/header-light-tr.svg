@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none" role="img" aria-label="Stranger — Yapay Zeka Sistemleri ve Yerel Öncelikli Yazılım Geliştirici">
   <defs>
     <linearGradient id="bgLightTr" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFC" />
-      <stop offset="55%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F1F5F9" />
+      <stop offset="0%" stop-color="#E8F0F2" />
+      <stop offset="55%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E8F0F2" />
     </linearGradient>
     <radialGradient id="glowLeftLTr" cx="18%" cy="22%" r="48%">
       <stop offset="0%" stop-color="#569EA1" stop-opacity="0.12" />
@@ -27,9 +27,10 @@
     <pattern id="gridLightTr" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1" />
     </pattern>
+    <clipPath id="cardClip"><rect x="1" y="1" width="898" height="198" rx="15" /></clipPath>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="199" rx="16" fill="url(#bgLightTr)" stroke="#D5E2E3" />
+  <rect x="0.5" y="0.5" width="899" height="199" rx="16" fill="url(#bgLightTr)" stroke="#B8CFD2" />
   <rect x="1" y="1" width="898" height="198" rx="15" fill="url(#gridLightTr)" />
   <rect x="1" y="1" width="898" height="198" rx="15" fill="url(#glowLeftLTr)" />
   <rect x="1" y="1" width="898" height="198" rx="15" fill="url(#glowRightLTr)" />
