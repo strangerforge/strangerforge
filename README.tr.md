@@ -20,7 +20,7 @@
 
 **Yerelde çalışan, denetlenebilir ve kullanıcının önünden çekilen yalın yazılımlar** geliştiriyorum — sıfır bağımlılıklı Python/MCP ajan altyapılarından çevrimdışı web ve mobil uygulamalara, otonom editoryal boru hatlarına kadar.
 
-- **Güncel Odak:** Çoklu ajan Markdown hafızası için [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2.4`) ile birlikte %100 çevrimdışı çalışan [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.1`) ve [Niyaz](https://niyaz-app.vercel.app) uygulamaları.
+- **Güncel Odak:** Çoklu ajan Markdown hafızası için [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2.4`) ile birlikte %100 çevrimdışı çalışan [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.2`) ve [Niyaz](https://niyaz-app.vercel.app) uygulamaları.
 - **Mühendislik Standartları:** Gereksiz bağımlılık yok, katı statik tipleme ve otomatik CI test kapıları, okunabilir düz dosya depolama ve varsayılan güvenlik sınırları.
 - **Portföy & Geri Bildirim:** Tüm canlı ürünleri **[strangerforge.github.io](https://strangerforge.github.io)** adresinde inceleyebilir, önerilerinizi [Tartışmalar](https://github.com/strangerforge/engramkeep/discussions) üzerinden paylaşabilirsiniz.
 
