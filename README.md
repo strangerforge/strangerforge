@@ -20,7 +20,7 @@
 
 I build **calm, auditable software that runs locally and stays out of your way**—from zero-dependency Python/MCP agent tooling to offline-first web & mobile apps and autonomous editorial pipelines.
 
-- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2.4`) for shared multi-agent Markdown memory, alongside 100% offline-first apps [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.0`), and [Niyaz](https://niyaz-app.vercel.app).
+- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2.4`) for shared multi-agent Markdown memory, alongside 100% offline-first apps [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.1`), and [Niyaz](https://niyaz-app.vercel.app).
 - **Engineering Standards:** Minimal dependencies, strict static typing & CI verification gates, human-readable flat-file storage, and security-by-default boundaries.
 - **Portfolio & Feedback:** Explore all live projects at **[strangerforge.github.io](https://strangerforge.github.io)** or share ideas via [Discussions](https://github.com/strangerforge/engramkeep/discussions).
 
