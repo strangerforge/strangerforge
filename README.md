@@ -20,7 +20,7 @@
 
 I build **calm, auditable software that runs locally and stays out of your way**—from zero-dependency Python/MCP agent tooling to offline-first web & mobile apps and autonomous editorial pipelines.
 
-- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2.4`) for shared multi-agent Markdown memory, alongside 100% offline-first apps [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.5.2`), and [Niyaz](https://niyaz-app.vercel.app).
+- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2.4`) for shared multi-agent Markdown memory, alongside 100% offline-first apps [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.0`), and [Niyaz](https://niyaz-app.vercel.app).
 - **Engineering Standards:** Minimal dependencies, strict static typing & CI verification gates, human-readable flat-file storage, and security-by-default boundaries.
 - **Portfolio & Feedback:** Explore all live projects at **[strangerforge.github.io](https://strangerforge.github.io)** or share ideas via [Discussions](https://github.com/strangerforge/engramkeep/discussions).
 
@@ -52,7 +52,7 @@ Offline-capable bilingual (EN/TR) browser studio combining on-demand Tesseract.j
 
 [![Release](https://img.shields.io/github/v/release/strangerforge/refik-hac-umre?style=flat-square&color=D4A238&label=Release)](https://github.com/strangerforge/refik-hac-umre/releases/latest) [![CI](https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml/badge.svg)](https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](https://github.com/strangerforge/refik-hac-umre/blob/main/LICENSE)
 
-Free, ad-free, registration-free pilgrimage companion with step-by-step Umrah & Hajj guides (4 madhhabs), GPS + step-counter Tawaf/Sa'y tracker, full offline Quran, 194+ duas with embedded Arabic audio, Qibla compass, 3-language SOS card, and SHA-256 verified Android OTA updates.
+Free, ad-free, registration-free pilgrimage companion with step-by-step Umrah & Hajj guides (4 madhhabs), draggable 3D Kaaba + GPS Tawaf/Sa'y stopwatch tracker, full offline Quran with transliteration & per-ayah audio, 1–140 Haram gate finder, 194+ duas with embedded Arabic audio, Qibla compass, optional free Gemini AI, 3-language SOS card, and SHA-256 verified Android OTA updates.
 
 [Open Live PWA](https://tavaf.vercel.app) · [Download Android APK](https://github.com/strangerforge/refik-hac-umre/releases/latest/download/Refik-Hac-Umre-Arkadasi.apk) · [View Repository](https://github.com/strangerforge/refik-hac-umre)
 

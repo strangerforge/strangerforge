@@ -20,7 +20,7 @@
 
 **Yerelde çalışan, denetlenebilir ve kullanıcının önünden çekilen yalın yazılımlar** geliştiriyorum — sıfır bağımlılıklı Python/MCP ajan altyapılarından çevrimdışı web ve mobil uygulamalara, otonom editoryal boru hatlarına kadar.
 
-- **Güncel Odak:** Çoklu ajan Markdown hafızası için [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2.4`) ile birlikte %100 çevrimdışı çalışan [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.5.2`) ve [Niyaz](https://niyaz-app.vercel.app) uygulamaları.
+- **Güncel Odak:** Çoklu ajan Markdown hafızası için [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2.4`) ile birlikte %100 çevrimdışı çalışan [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.0`) ve [Niyaz](https://niyaz-app.vercel.app) uygulamaları.
 - **Mühendislik Standartları:** Gereksiz bağımlılık yok, katı statik tipleme ve otomatik CI test kapıları, okunabilir düz dosya depolama ve varsayılan güvenlik sınırları.
 - **Portföy & Geri Bildirim:** Tüm canlı ürünleri **[strangerforge.github.io](https://strangerforge.github.io)** adresinde inceleyebilir, önerilerinizi [Tartışmalar](https://github.com/strangerforge/engramkeep/discussions) üzerinden paylaşabilirsiniz.
 
@@ -52,7 +52,7 @@
 
 [![Sürüm](https://img.shields.io/github/v/release/strangerforge/refik-hac-umre?style=flat-square&color=D4A238&label=S%C3%BCr%C3%BCm)](https://github.com/strangerforge/refik-hac-umre/releases/latest) [![CI](https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml/badge.svg)](https://github.com/strangerforge/refik-hac-umre/actions/workflows/ci.yml) [![Lisans](https://img.shields.io/badge/Lisans-MIT-10B981?style=flat-square)](https://github.com/strangerforge/refik-hac-umre/blob/main/LICENSE)
 
-4 mezhep notlu adım adım Umre & Hac rehberleri, GPS + adım sayaçlı Tavaf/Sa'y sayacı, tam çevrimdışı Kur'an, gömülü Arapça sesli 194+ dua, Kıble pusulası, 3 dilli SOS kartı ve SHA-256 doğrulamalı Android OTA güncellemeleri sunan ücretsiz, reklamsız rehber.
+4 mezhep notlu adım adım Umre & Hac rehberleri, sürüklenebilir 3B Kâbe & canlı kronometreli GPS Tavaf/Sa'y sayacı, Türkçe okunuşlu ve ayet bazlı sesli tam çevrimdışı Kur'an, 1–140 Harem kapı bulucu, 194+ dua, Kıble pusulası, isteğe bağlı ücretsiz Gemini YZ, 3 dilli SOS kartı ve SHA-256 doğrulamalı Android OTA güncellemeleri sunan ücretsiz, reklamsız rehber.
 
 [Canlı PWA'yı Aç](https://tavaf.vercel.app) · [Android APK İndir](https://github.com/strangerforge/refik-hac-umre/releases/latest/download/Refik-Hac-Umre-Arkadasi.apk) · [Repoyu İncele](https://github.com/strangerforge/refik-hac-umre/blob/main/README.tr.md)
 
