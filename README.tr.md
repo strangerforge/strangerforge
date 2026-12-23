@@ -20,7 +20,7 @@
 
 **Yerelde çalışan, denetlenebilir ve kullanıcının önünden çekilen yalın yazılımlar** geliştiriyorum — sıfır bağımlılıklı Python/MCP ajan altyapılarından çevrimdışı web ve mobil uygulamalara, otonom editoryal boru hatlarına kadar.
 
-- **Güncel Odak:** Çoklu ajan Markdown hafızası için [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2.4`) ile birlikte %100 çevrimdışı çalışan [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.2`) ve [Niyaz](https://niyaz-app.vercel.app) uygulamaları.
+- **Güncel Odak:** Çoklu ajan Markdown hafızası için [Engramkeep](https://github.com/strangerforge/engramkeep/blob/main/README.tr.md) (`v1.2.4`) ile birlikte %100 çevrimdışı çalışan [DocFix](https://docfix-studio.vercel.app) (`v3.0.0`), [Refik](https://tavaf.vercel.app) (`v1.6.2`) ve [Niyaz](https://niyaz-app.vercel.app) uygulamaları.
 - **Mühendislik Standartları:** Gereksiz bağımlılık yok, katı statik tipleme ve otomatik CI test kapıları, okunabilir düz dosya depolama ve varsayılan güvenlik sınırları.
 - **Portföy & Geri Bildirim:** Tüm canlı ürünleri **[strangerforge.github.io](https://strangerforge.github.io)** adresinde inceleyebilir, önerilerinizi [Tartışmalar](https://github.com/strangerforge/engramkeep/discussions) üzerinden paylaşabilirsiniz.
 
@@ -42,7 +42,7 @@
 
 [![Sürüm](https://img.shields.io/github/v/release/strangerforge/docfix?style=flat-square&color=0EA5E9&label=S%C3%BCr%C3%BCm)](https://github.com/strangerforge/docfix/releases/latest) [![CI](https://github.com/strangerforge/docfix/actions/workflows/ci.yml/badge.svg)](https://github.com/strangerforge/docfix/actions/workflows/ci.yml) [![Gizlilik](https://img.shields.io/badge/Gizlilik-%25100%20Yerel-10B981?style=flat-square)](https://github.com/strangerforge/docfix/blob/main/README.tr.md)
 
-İsteğe bağlı Tesseract.js WASM OCR, çevrimdışı Word (`.docx`) ve Excel (`.xlsx`) dönüştürme, perspektif/eğrilik düzeltmeli otomatik tarama, doğrulamalı PII sansürleme, filigran ve çok sayfalı PDF araçlarını sıfır sunucu ve sıfır bulut yüklemesiyle tarayıcıda birleştirir.
+İsteğe bağlı Tesseract.js WASM OCR, çevrimdışı Word (`.docx`) / Excel (`.xlsx`) ve toplu fiş masraf dönüştürücüleri, 128-bit parola korumalı PDF oluşturma, kimlik A4 sihirbazı, canlı otomatik çekimli kamera, çift sayfa bölme, görsel/metin belge karşılaştırma, klasörlü/aramalı yerel arşiv, EXIF/GPS temizleme göstergesi ve PII sansürlemeyi sıfır sunucuyla tarayıcıda birleştirir.
 
 [Canlı PWA (`docfix-studio.vercel.app`)](https://docfix-studio.vercel.app) · [Repoyu İncele](https://github.com/strangerforge/docfix/blob/main/README.tr.md)
 

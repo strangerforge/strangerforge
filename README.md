@@ -20,7 +20,7 @@
 
 I build **calm, auditable software that runs locally and stays out of your way**—from zero-dependency Python/MCP agent tooling to offline-first web & mobile apps and autonomous editorial pipelines.
 
-- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2.4`) for shared multi-agent Markdown memory, alongside 100% offline-first apps [DocFix](https://docfix-studio.vercel.app) (`v2.3.4`), [Refik](https://tavaf.vercel.app) (`v1.6.2`), and [Niyaz](https://niyaz-app.vercel.app).
+- **Current Focus:** Evolving [Engramkeep](https://github.com/strangerforge/engramkeep) (`v1.2.4`) for shared multi-agent Markdown memory, alongside 100% offline-first apps [DocFix](https://docfix-studio.vercel.app) (`v3.0.0`), [Refik](https://tavaf.vercel.app) (`v1.6.2`), and [Niyaz](https://niyaz-app.vercel.app).
 - **Engineering Standards:** Minimal dependencies, strict static typing & CI verification gates, human-readable flat-file storage, and security-by-default boundaries.
 - **Portfolio & Feedback:** Explore all live projects at **[strangerforge.github.io](https://strangerforge.github.io)** or share ideas via [Discussions](https://github.com/strangerforge/engramkeep/discussions).
 
@@ -42,7 +42,7 @@ Local-first Python CLI, MCP server (tools, resources & prompts), and loopback da
 
 [![Release](https://img.shields.io/github/v/release/strangerforge/docfix?style=flat-square&color=0EA5E9&label=Release)](https://github.com/strangerforge/docfix/releases/latest) [![CI](https://github.com/strangerforge/docfix/actions/workflows/ci.yml/badge.svg)](https://github.com/strangerforge/docfix/actions/workflows/ci.yml) [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local--Only-10B981?style=flat-square)](https://github.com/strangerforge/docfix)
 
-Offline-capable bilingual (EN/TR) browser studio combining on-demand Tesseract.js WASM OCR, offline Word (`.docx`) & Excel (`.xlsx`) converters, print-grade auto-scan dewarp, checksum-verified PII redaction, watermarks, and multi-page PDF tools—with zero backend and zero cloud uploads.
+Offline-capable bilingual (EN/TR) browser studio combining on-demand Tesseract.js WASM OCR, Word (`.docx`) / Excel (`.xlsx`) & batch receipt-to-formula expense converters, 128-bit password-encrypted PDF export, ISO ID-card A4 wizard, live auto-shutter camera, book spread split, visual+text document diff, archive folders/OCR search, EXIF/GPS audit, and checksum-verified PII redaction—with zero backend and zero cloud uploads.
 
 [Open Live PWA (`docfix-studio.vercel.app`)](https://docfix-studio.vercel.app) · [View Repository](https://github.com/strangerforge/docfix)
 
